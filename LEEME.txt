@@ -1,0 +1,32 @@
+GUÍA INTERACTIVA 3D DEL ITS MOTUL — SPRINT 1 (cimientos) + AVANCE DEL SPRINT 2
+
+AVANCE DEL SPRINT 2: la lógica de escena/cámara/selección/panel está hecha y probada (95 pruebas); el render 3D y la
+interfaz AÚN NO están cableados (la página principal sigue siendo el tablero de estado). Ver docs/AVANCE_SPRINT_2.md.
+
+QUÉ ES
+Base de la réplica web de la guía en Processing 4: Next.js 16 + Supabase + TypeScript. Este sprint NO trae la maqueta 3D
+(llega en el Sprint 2); trae lo que la sostiene: base de datos con seguridad, datos sembrados, buscador, validaciones, pruebas y CI.
+
+QUÉ INCLUYE
+- supabase/migrations   9 migraciones: esquema multi-campus versionado, RLS (28 tablas), funciones (publicar, restaurar,
+                        mapa_publicado, buscar_entidades, rutas compartidas), Storage, Realtime y comentarios.
+- data/original         CSV y texto de la versión original (fuente del seed; ejemplo=1 marca datos de muestra).
+- src/modules           datos (CSV→modelo, búsqueda, BSP, geometría, validación), config, mision y carpetas del resto.
+- scripts               seed idempotente, verificación de datos, generador del diccionario.
+- tests/db, tests/e2e   pruebas de base de datos (72) y de humo con Playwright (10); 49 unitarias en src/ y scripts/.
+- docs                  PLAN, SUPUESTOS, ESPECIFICACION, ADR, DICCIONARIO_DATOS, PRUEBAS y PROMPT_CONTINUACION.
+- tools/emulador-supabase  arnés sin Docker para correr las pruebas de BD (solo pruebas).
+
+PRIMEROS PASOS
+1) Node 22.12 o superior y Docker.   2) npm ci   3) cp .env.example .env.local
+4) npm run db:start   5) npx supabase status -o env  (copia URL y claves a .env.local)
+6) npm run db:seed    7) npm run dev  → http://localhost:3000
+Detalles en README.md. Pruebas: npm run check · npm run test:db · npm run test:e2e.
+
+IMPORTANTE
+- No se ejecutaron aquí: la CLI de Supabase, GitHub Actions ni Vercel (no había Docker). Sí se verificó todo lo demás contra un
+  PostgreSQL 16 + PostgREST que emula Supabase. Detalle en docs/PLAN.md §7.
+- 19 de 20 edificios y varios datos siguen marcados como EJEMPLO: la portada muestra cuántos faltan por sustituir.
+
+PARA CONTINUAR EN OTRO CHAT
+Abre docs/PROMPT_CONTINUACION.md: trae el prompt listo, el alcance del Sprint 2 y lo aprendido del original.
