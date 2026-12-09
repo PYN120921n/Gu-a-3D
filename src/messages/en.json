@@ -1,0 +1,36 @@
+{
+  "Inicio": {
+    "titulo": "ITS Motul 3D Interactive Guide",
+    "subtitulo": "TecNM Campus Motul · touch kiosks and public web",
+    "fase": "Sprint 1 · Foundations",
+    "intro": "Database, security, data seeded from the Processing version, and tests. The 3D model arrives in Sprint 2.",
+    "estadoTitulo": "Database status",
+    "conectado": "Connected to Supabase",
+    "sinConexion": "Not connected to Supabase",
+    "sinConexionAyuda": "Copy .env.example to .env.local, start Supabase (npm run db:start) and seed the data (npm run db:seed).",
+    "sinMapa": "The campus has no published map yet. Run npm run db:seed.",
+    "errorLectura": "The published map could not be read.",
+    "campus": "Campus",
+    "version": "Published version",
+    "publicadaEl": "Published on {fecha}",
+    "completitudTitulo": "Content completeness",
+    "completitudAyuda": "How much data is still marked as SAMPLE and must be replaced with official information.",
+    "total": "{n, plural, one {# row} other {# rows}}",
+    "ejemplos": "{n} sample",
+    "tablas": {
+      "edificios": "Buildings",
+      "espacios": "Spaces",
+      "personal": "Staff",
+      "carreras": "Degree programs",
+      "extraescolares": "Extracurriculars",
+      "textos": "Institutional texts",
+      "puntos_salida": "Starting points",
+      "pois": "Points of interest",
+      "planos": "Floor plans"
+    },
+    "grafoTitulo": "Path graph",
+    "grafo": "{nodos} nodes · {aristas} edges · {arboles} trees",
+    "paletaTitulo": "Visual identity",
+    "idioma": "Español"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "Inicio": {
+    "titulo": "Guía interactiva 3D del ITS Motul",
+    "subtitulo": "TecNM Campus Motul · kioscos táctiles y web pública",
+    "fase": "Sprint 1 · Cimientos",
+    "intro": "Base de datos, seguridad, datos sembrados desde la versión de Processing y pruebas. La maqueta 3D llega en el Sprint 2.",
+    "estadoTitulo": "Estado de la base de datos",
+    "conectado": "Conectado a Supabase",
+    "sinConexion": "Sin conexión a Supabase",
+    "sinConexionAyuda": "Copia .env.example a .env.local, levanta Supabase (npm run db:start) y siembra los datos (npm run db:seed).",
+    "sinMapa": "El campus todavía no tiene un mapa publicado. Ejecuta npm run db:seed.",
+    "errorLectura": "No se pudo leer el mapa publicado.",
+    "campus": "Campus",
+    "version": "Versión publicada",
+    "publicadaEl": "Publicada el {fecha}",
+    "completitudTitulo": "Completitud del contenido",
+    "completitudAyuda": "Cuántos datos siguen marcados como EJEMPLO y deben sustituirse por información oficial.",
+    "total": "{n, plural, one {# fila} other {# filas}}",
+    "ejemplos": "{n} de ejemplo",
+    "tablas": {
+      "edificios": "Edificios",
+      "espacios": "Espacios",
+      "personal": "Personal",
+      "carreras": "Carreras",
+      "extraescolares": "Extraescolares",
+      "textos": "Textos institucionales",
+      "puntos_salida": "Puntos de salida",
+      "pois": "Puntos de interés",
+      "planos": "Planos"
+    },
+    "grafoTitulo": "Grafo de caminos",
+    "grafo": "{nodos} nodos · {aristas} aristas · {arboles} árboles",
+    "paletaTitulo": "Identidad visual",
+    "idioma": "English"
+  }
+}
